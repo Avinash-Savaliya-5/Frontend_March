@@ -1,0 +1,56 @@
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@section NavLinks {
+    <a href="/Patient/Dashboard">Dashboard</a>
+    <a href="/Patient/Book">Book</a>
+    <a href="/Patient/Appointments">Appointments</a>
+    <a href="/Patient/Prescriptions">Prescriptions</a>
+    <a href="/Patient/Reports">Reports</a>
+}
+
+<div class="page-title">Book an Appointment</div>
+<div class="page-subtitle">Choose a date and time slot for your visit</div>
+
+@if (TempData["BookError"] != null)
+{
+    <div class="alert alert-error">✗ @TempData["BookError"]</div>
+}
+
+<div class="card" style="max-width:520px;">
+    <div class="card-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Appointment Details
+    </div>
+    <form method="post">
+        <label>Appointment Date</label>
+        <input type="date" name="appointmentDate" required />
+
+        <label>Time Slot</label>
+        <select name="timeSlot">
+            <option value="09:00-09:15">09:00 AM – 09:15 AM</option>
+            <option value="09:15-09:30">09:15 AM – 09:30 AM</option>
+            <option value="09:30-09:45">09:30 AM – 09:45 AM</option>
+            <option value="09:45-10:00">09:45 AM – 10:00 AM</option>
+            <option value="10:00-10:15">10:00 AM – 10:15 AM</option>
+            <option value="10:15-10:30">10:15 AM – 10:30 AM</option>
+            <option value="10:30-10:45">10:30 AM – 10:45 AM</option>
+            <option value="10:45-11:00">10:45 AM – 11:00 AM</option>
+            <option value="11:00-11:15">11:00 AM – 11:15 AM</option>
+            <option value="11:15-11:30">11:15 AM – 11:30 AM</option>
+            <option value="11:30-11:45">11:30 AM – 11:45 AM</option>
+            <option value="11:45-12:00">11:45 AM – 12:00 PM</option>
+            <option value="14:00-14:15">02:00 PM – 02:15 PM</option>
+            <option value="14:15-14:30">02:15 PM – 02:30 PM</option>
+            <option value="14:30-14:45">02:30 PM – 02:45 PM</option>
+            <option value="14:45-15:00">02:45 PM – 03:00 PM</option>
+            <option value="15:00-15:15">03:00 PM – 03:15 PM</option>
+            <option value="15:15-15:30">03:15 PM – 03:30 PM</option>
+            <option value="15:30-15:45">03:30 PM – 03:45 PM</option>
+            <option value="15:45-16:00">03:45 PM – 04:00 PM</option>
+        </select>
+
+        <button type="submit">Confirm Appointment</button>
+    </form>
+</div>

@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Controllers",
+    "\\Views",
+    "\\Views\\Admin",
+    "\\Views\\Doctor"
+  ],
+  "SelectedNode": "\\Views\\Doctor\\Queue.cshtml",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "lROL/djOskk=",
+  "success": true,
+  "projectFilePath": "D:\\MVC_Projects\\March_Frontend_Test\\123\\Clinic_Queue_Management_FrontendExam\\Frontend_March\\Clinic_Queue_Management_FrontendExam.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\admin\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

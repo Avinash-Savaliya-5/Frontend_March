@@ -1,0 +1,37 @@
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@section NavLinks {
+    <a href="/Patient/Dashboard">Dashboard</a>
+    <a href="/Patient/Book">Book</a>
+    <a href="/Patient/Appointments">Appointments</a>
+    <a href="/Patient/Prescriptions">Prescriptions</a>
+    <a href="/Patient/Reports">Reports</a>
+}
+
+<div class="page-title">Welcome Back</div>
+<div class="page-subtitle">Your health dashboard at a glance</div>
+
+<div class="stats-grid">
+    <div class="stat-card">
+        <div style="font-size:2rem;">📅</div>
+        <div class="stat-label" style="margin-top:8px;">Book Appointment</div>
+        <a href="/Patient/Book" class="btn btn-primary btn-sm" style="margin-top:12px;width:100%;">Book Now</a>
+    </div>
+    <div class="stat-card">
+        <div style="font-size:2rem;">📋</div>
+        <div class="stat-label" style="margin-top:8px;">My Appointments</div>
+        <a href="/Patient/Appointments" class="btn btn-secondary btn-sm" style="margin-top:12px;width:100%;">View All</a>
+    </div>
+    <div class="stat-card">
+        <div style="font-size:2rem;">💊</div>
+        <div class="stat-label" style="margin-top:8px;">My Prescriptions</div>
+        <a href="/Patient/Prescriptions" class="btn btn-secondary btn-sm" style="margin-top:12px;width:100%;">View All</a>
+    </div>
+    <div class="stat-card">
+        <div style="font-size:2rem;">🧪</div>
+        <div class="stat-label" style="margin-top:8px;">My Reports</div>
+        <a href="/Patient/Reports" class="btn btn-secondary btn-sm" style="margin-top:12px;width:100%;">View All</a>
+    </div>
+</div>

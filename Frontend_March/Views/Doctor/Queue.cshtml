@@ -1,0 +1,57 @@
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@section NavLinks {
+    <a href="/Doctor/Queue">Queue</a>
+}
+
+<div class="section-header">
+    <div>
+        <div class="page-title">Today's Queue</div>
+        <div class="page-subtitle">Patients waiting for your consultation</div>
+    </div>
+    <div class="pill">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        @DateTime.Now.ToString("dd MMM yyyy")
+    </div>
+</div>
+
+<div class="card">
+    @if (Model != null)
+    {
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Token</th>
+                    <th>Patient</th>
+                    <th>Time Slot</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var q in Model)
+                {
+                    <tr>
+                        <td><span class="token-number">@q.tokenNumber</span></td>
+                        <td>@q.patient?.name</td>
+                        <td>@q.appointment?.timeSlot</td>
+                        <td>
+                            <div class="action-buttons">
+                                <a href="/Doctor/AddPrescription?appointmentId=@q.appointmentId" class="btn btn-success btn-sm">Prescription</a>
+                                <a href="/Doctor/AddReport?appointmentId=@q.appointmentId" class="btn btn-info btn-sm">Report</a>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <div class="empty-state">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+            <p style="margin-top:12px;">No patients in queue for today.</p>
+        </div>
+    }
+</div>

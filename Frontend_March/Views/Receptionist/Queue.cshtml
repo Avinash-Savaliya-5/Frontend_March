@@ -1,0 +1,79 @@
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    string currentDate = ViewBag.Date ?? DateTime.Now.ToString("yyyy-MM-dd");
+}
+
+@section NavLinks {
+    <a href="/Receptionist/Queue">Queue</a>
+    <a href="/Receptionist/TVDisplay">TV Display</a>
+}
+
+<div class="section-header">
+    <div>
+        <div class="page-title">Daily Queue</div>
+        <div class="page-subtitle">Manage patient flow for @currentDate</div>
+    </div>
+    <form method="get" style="display:flex;gap:8px;align-items:center;">
+        <input type="date" name="date" value="@currentDate" style="width:auto;margin:0;padding:9px 12px;font-size:0.85rem;" />
+        <button type="submit" style="width:auto;padding:9px 18px;">View</button>
+    </form>
+</div>
+
+<div class="card">
+    @if (Model != null)
+    {
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Token</th>
+                    <th>Patient</th>
+                    <th>Time Slot</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var q in Model)
+                {
+                    string status = (string)q.status;
+                    string cls = status == "waiting" ? "badge-waiting" : status == "in_progress" ? "badge-inprogress" : status == "done" ? "badge-done" : "badge-skipped";
+                    <tr>
+                        <td><span class="token-number">@q.tokenNumber</span></td>
+                        <td>@q.patient?.name</td>
+                        <td>@q.appointment?.timeSlot</td>
+                        <td><span class="badge @cls">@status</span></td>
+                        <td>
+                            <div class="action-buttons">
+                                @if (status == "waiting")
+                                {
+                                    <form method="post" action="/Receptionist/UpdateStatus" style="display:inline;">
+                                        <input type="hidden" name="id" value="@q.id" />
+                                        <input type="hidden" name="status" value="in_progress" />
+                                        <button type="submit" class="btn btn-warning btn-sm">Call In</button>
+                                    </form>
+                                    <form method="post" action="/Receptionist/UpdateStatus" style="display:inline;">
+                                        <input type="hidden" name="id" value="@q.id" />
+                                        <input type="hidden" name="status" value="skipped" />
+                                        <button type="submit" class="btn btn-secondary btn-sm">Skip</button>
+                                    </form>
+                                }
+                                @if (status == "in_progress")
+                                {
+                                    <form method="post" action="/Receptionist/UpdateStatus" style="display:inline;">
+                                        <input type="hidden" name="id" value="@q.id" />
+                                        <input type="hidden" name="status" value="done" />
+                                        <button type="submit" class="btn btn-success btn-sm">Done</button>
+                                    </form>
+                                }
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <div class="empty-state">No queue entries for this date.</div>
+    }
+</div>

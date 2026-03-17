@@ -1,0 +1,82 @@
+@model Clinic_Queue_Management_FrontendExam.Models.LoginModel
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sign In — Clinic Queue</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        .login-wrap {
+            width: 380px;
+        }
+        .login-logo {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+        .login-logo svg {
+            color: #14b8a6;
+            margin-bottom: 12px;
+        }
+        .login-logo h1 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #e2e8f0;
+        }
+        .login-logo p {
+            color: #94a3b8;
+            font-size: 0.85rem;
+            margin-top: 4px;
+        }
+        .login-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 36px;
+            backdrop-filter: blur(20px);
+        }
+        .login-card button[type="submit"] {
+            margin-top: 4px;
+            font-size: 0.95rem;
+            padding: 13px;
+            letter-spacing: 0.02em;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-wrap">
+        <div class="login-logo">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+            </svg>
+            <h1>Clinic Queue</h1>
+            <p>Management System</p>
+        </div>
+        <div class="login-card">
+            @if (ViewBag.Error != null)
+            {
+                <div class="alert alert-error">@ViewBag.Error</div>
+            }
+            <form method="post">
+                <label>Email Address</label>
+                <input type="email" name="Email" placeholder="you@example.com" required />
+
+                <label>Password</label>
+                <input type="password" name="Password" placeholder="Enter your password" required />
+
+                <button type="submit">Sign In</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

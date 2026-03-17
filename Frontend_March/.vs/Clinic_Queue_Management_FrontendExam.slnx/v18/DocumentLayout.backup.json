@@ -1,0 +1,469 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\receptionist\\queue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\receptionist\\queue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\patient\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\patient\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\doctor\\queue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\doctor\\queue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\doctor\\addreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\doctor\\addreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\doctor\\addprescription.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\doctor\\addprescription.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\receptionist\\tvdisplay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\receptionist\\tvdisplay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\patient\\prescriptions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\patient\\prescriptions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\patient\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\patient\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\patient\\appointments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\patient\\appointments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\patient\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\patient\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\patient\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\patient\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\controllers\\receptionistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:controllers\\receptionistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\models\\reportmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:models\\reportmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\models\\prescriptionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:models\\prescriptionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\models\\queuemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:models\\queuemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\models\\appointmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:models\\appointmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|d:\\asp.net\\clinic_queue_management_frontendexam\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA69E66E-AA92-FA05-CD77-1BF2E2004FA3}|Clinic_Queue_Management_FrontendExam.csproj|solutionrelative:models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:56:47.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DoctorController.cs",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "Controllers\\DoctorController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAQwFMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:04:17.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Queue.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Doctor\\Queue.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctor\\Queue.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Doctor\\Queue.cshtml",
+              "RelativeToolTip": "Views\\Doctor\\Queue.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwCEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:10:56.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddReport.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Doctor\\AddReport.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctor\\AddReport.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Doctor\\AddReport.cshtml",
+              "RelativeToolTip": "Views\\Doctor\\AddReport.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:11:37.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddPrescription.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Doctor\\AddPrescription.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctor\\AddPrescription.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Doctor\\AddPrescription.cshtml",
+              "RelativeToolTip": "Views\\Doctor\\AddPrescription.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:11:19.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PatientController.cs",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "Controllers\\PatientController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAuwEYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:56:32.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:16:22.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Reports.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Patient\\Reports.cshtml",
+              "RelativeDocumentMoniker": "Views\\Patient\\Reports.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Patient\\Reports.cshtml",
+              "RelativeToolTip": "Views\\Patient\\Reports.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:27:00.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Queue.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Receptionist\\Queue.cshtml",
+              "RelativeDocumentMoniker": "Views\\Receptionist\\Queue.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Receptionist\\Queue.cshtml",
+              "RelativeToolTip": "Views\\Receptionist\\Queue.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:28:29.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TVDisplay.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Receptionist\\TVDisplay.cshtml",
+              "RelativeDocumentMoniker": "Views\\Receptionist\\TVDisplay.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Receptionist\\TVDisplay.cshtml",
+              "RelativeToolTip": "Views\\Receptionist\\TVDisplay.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:28:54.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Prescriptions.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Patient\\Prescriptions.cshtml",
+              "RelativeDocumentMoniker": "Views\\Patient\\Prescriptions.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Patient\\Prescriptions.cshtml",
+              "RelativeToolTip": "Views\\Patient\\Prescriptions.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAwBgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:26:40.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Patient\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Patient\\Details.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Patient\\Details.cshtml",
+              "RelativeToolTip": "Views\\Patient\\Details.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:26:24.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Appointments.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Patient\\Appointments.cshtml",
+              "RelativeDocumentMoniker": "Views\\Patient\\Appointments.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Patient\\Appointments.cshtml",
+              "RelativeToolTip": "Views\\Patient\\Appointments.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:26:08.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Book.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Patient\\Book.cshtml",
+              "RelativeDocumentMoniker": "Views\\Patient\\Book.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Patient\\Book.cshtml",
+              "RelativeToolTip": "Views\\Patient\\Book.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:25:47.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Patient\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Patient\\Dashboard.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Patient\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Patient\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:25:34.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Users.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Admin\\Users.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Users.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:18:03.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReceptionistController.cs",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Controllers\\ReceptionistController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReceptionistController.cs",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Controllers\\ReceptionistController.cs",
+              "RelativeToolTip": "Controllers\\ReceptionistController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:57:03.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Models\\LoginModel.cs",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Models\\LoginModel.cs",
+              "RelativeToolTip": "Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:58:12.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Login.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:04:44.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T03:05:19.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAswFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-17T03:16:51.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:56:09.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:55:48.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ReportModel.cs",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Models\\ReportModel.cs",
+              "RelativeDocumentMoniker": "Models\\ReportModel.cs",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Models\\ReportModel.cs",
+              "RelativeToolTip": "Models\\ReportModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:59:45.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PrescriptionModel.cs",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Models\\PrescriptionModel.cs",
+              "RelativeDocumentMoniker": "Models\\PrescriptionModel.cs",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Models\\PrescriptionModel.cs",
+              "RelativeToolTip": "Models\\PrescriptionModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:59:17.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "QueueModel.cs",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Models\\QueueModel.cs",
+              "RelativeDocumentMoniker": "Models\\QueueModel.cs",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Models\\QueueModel.cs",
+              "RelativeToolTip": "Models\\QueueModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:59:06.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AppointmentModel.cs",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Models\\AppointmentModel.cs",
+              "RelativeDocumentMoniker": "Models\\AppointmentModel.cs",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Models\\AppointmentModel.cs",
+              "RelativeToolTip": "Models\\AppointmentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:58:52.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "Models\\UserModel.cs",
+              "ToolTip": "D:\\Asp.net\\Clinic_Queue_Management_FrontendExam\\Models\\UserModel.cs",
+              "RelativeToolTip": "Models\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:58:33.369Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

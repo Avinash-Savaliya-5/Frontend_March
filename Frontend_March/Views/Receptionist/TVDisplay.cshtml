@@ -1,0 +1,47 @@
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content="30" />
+    <title>Queue Display — Clinic Queue</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+    <style>
+        body { display:block; min-height:100vh; padding:40px; }
+        .tv-title { font-size:2rem; font-weight:800; color:#14b8a6; text-align:center; margin-bottom:8px; }
+        .tv-date  { text-align:center; color:#94a3b8; margin-bottom:32px; font-size:1rem; }
+        .tv-grid  { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:16px; }
+        .tv-card  { background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:14px; padding:24px; text-align:center; }
+        .tv-token { font-size:3rem; font-weight:900; color:#14b8a6; line-height:1; }
+        .tv-name  { font-size:0.9rem; color:#e2e8f0; margin-top:10px; }
+        .tv-status{ margin-top:10px; }
+        .tv-inprogress .tv-token { color:#f59e0b; }
+        .tv-inprogress { border-color:rgba(245,158,11,0.4); animation: pulse 2s infinite; }
+        @@keyframes pulse { 0%,100%{box-shadow:0 0 0 0 rgba(245,158,11,0.3)} 50%{box-shadow:0 0 0 12px rgba(245,158,11,0)} }
+    </style>
+</head>
+<body>
+    <div class="tv-title">Clinic Queue</div>
+    <div class="tv-date">@DateTime.Now.ToString("dddd, dd MMMM yyyy") · Auto-refreshes every 30s</div>
+
+    @if (Model != null)
+    {
+        <div class="tv-grid">
+            @foreach (var q in Model)
+            {
+                string st = (string)q.status;
+                if (st == "done" || st == "skipped") continue;
+                string cardCls = st == "in_progress" ? "tv-card tv-inprogress" : "tv-card";
+                string stCls   = st == "in_progress" ? "badge badge-inprogress" : "badge badge-waiting";
+                <div class="@cardCls">
+                    <div class="tv-token">@q.tokenNumber</div>
+                    <div class="tv-name">@q.patient?.name</div>
+                    <div class="tv-status"><span class="@stCls">@st</span></div>
+                </div>
+            }
+        </div>
+    }
+</body>
+</html>

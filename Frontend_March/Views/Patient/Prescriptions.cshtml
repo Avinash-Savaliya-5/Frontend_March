@@ -1,0 +1,53 @@
+@using Newtonsoft.Json.Linq
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var prescriptions = Model as JArray ?? new JArray();
+}
+
+@section NavLinks {
+    <a href="/Patient/Dashboard">Dashboard</a>
+    <a href="/Patient/Book">Book</a>
+    <a href="/Patient/Appointments">Appointments</a>
+    <a href="/Patient/Prescriptions">Prescriptions</a>
+    <a href="/Patient/Reports">Reports</a>
+}
+
+<div class="page-title">My Prescriptions</div>
+<div class="page-subtitle">Medicines prescribed by your doctor</div>
+
+<div class="card">
+    @if (prescriptions.Count > 0)
+    {
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Medicines</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (JObject p in prescriptions)
+                {
+                    <tr>
+                        <td>@p["createdAt"]</td>
+                        <td>
+                            @foreach (JObject m in (p["medicines"] as JArray ?? new JArray()))
+                            {
+                                <div style="margin-bottom:4px;">
+                                    <strong>@m["name"]</strong>
+                                    <span style="color:#94a3b8;font-size:0.8rem;"> · @m["dosage"] · @m["duration"]</span>
+                                </div>
+                            }
+                        </td>
+                        <td style="color:#94a3b8;">@(p["notes"]?.ToString() ?? "—")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <div class="empty-state">No prescriptions yet.</div>
+    }
+</div>

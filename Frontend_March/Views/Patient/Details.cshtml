@@ -1,0 +1,102 @@
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@section NavLinks {
+    <a href="/Patient/Dashboard">Dashboard</a>
+    <a href="/Patient/Book">Book</a>
+    <a href="/Patient/Appointments">Appointments</a>
+    <a href="/Patient/Prescriptions">Prescriptions</a>
+    <a href="/Patient/Reports">Reports</a>
+}
+
+<div class="page-title">Appointment Details</div>
+<div class="page-subtitle">Full record for this visit</div>
+
+@if (Model != null)
+{
+    <div class="card">
+        <div class="card-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Visit Info
+        </div>
+        <table class="table">
+            <tr>
+                <td style="color:#94a3b8;width:140px;">Date</td>
+                <td>@Model.appointmentDate</td>
+            </tr>
+            <tr>
+                <td style="color:#94a3b8;">Time Slot</td>
+                <td>@Model.timeSlot</td>
+            </tr>
+            <tr>
+                <td style="color:#94a3b8;">Status</td>
+                <td>
+                    @{
+                        var st = (string)(Model.status ?? "queued");
+                        var cls = st == "queued" ? "badge-waiting" : st == "in_progress" ? "badge-inprogress" : st == "done" ? "badge-done" : "badge-skipped";
+                    }
+                    <span class="badge @cls">@st</span>
+                </td>
+            </tr>
+            @if (Model.queueEntry != null)
+            {
+                <tr>
+                    <td style="color:#94a3b8;">Queue Token</td>
+                    <td><span class="token-number">@Model.queueEntry.tokenNumber</span></td>
+                </tr>
+            }
+        </table>
+    </div>
+
+    @if (Model.prescription != null)
+    {
+        <div class="card">
+            <div class="card-title">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="2"/></svg>
+                Prescription
+            </div>
+            <p style="color:#94a3b8;font-size:0.875rem;margin-bottom:12px;">Notes: @Model.prescription.notes</p>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Medicine</th>
+                        <th>Dosage</th>
+                        <th>Duration</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var m in Model.prescription.medicines)
+                    {
+                        <tr>
+                            <td>@m.name</td>
+                            <td>@m.dosage</td>
+                            <td>@m.duration</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+
+    @if (Model.report != null)
+    {
+        <div class="card">
+            <div class="card-title">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                Medical Report
+            </div>
+            <table class="table">
+                <tr><td style="color:#94a3b8;width:160px;">Diagnosis</td><td>@Model.report.diagnosis</td></tr>
+                <tr><td style="color:#94a3b8;">Test Recommended</td><td>@(Model.report.testRecommended ?? "—")</td></tr>
+                <tr><td style="color:#94a3b8;">Remarks</td><td>@(Model.report.remarks ?? "—")</td></tr>
+            </table>
+        </div>
+    }
+}
+else
+{
+    <div class="card"><div class="empty-state">Appointment not found.</div></div>
+}
+
+<a href="/Patient/Appointments" class="btn btn-secondary">← Back to Appointments</a>

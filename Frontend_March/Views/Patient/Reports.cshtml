@@ -1,0 +1,47 @@
+@using Newtonsoft.Json.Linq
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var reports = Model as JArray ?? new JArray();
+}
+
+@section NavLinks {
+    <a href="/Patient/Dashboard">Dashboard</a>
+    <a href="/Patient/Book">Book</a>
+    <a href="/Patient/Appointments">Appointments</a>
+    <a href="/Patient/Prescriptions">Prescriptions</a>
+    <a href="/Patient/Reports">Reports</a>
+}
+
+<div class="page-title">My Reports</div>
+<div class="page-subtitle">Medical reports from your visits</div>
+
+<div class="card">
+    @if (reports.Count > 0)
+    {
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Diagnosis</th>
+                    <th>Tests</th>
+                    <th>Remarks</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (JObject r in reports)
+                {
+                    <tr>
+                        <td>@r["createdAt"]</td>
+                        <td>@r["diagnosis"]</td>
+                        <td style="color:#94a3b8;">@(r["testRecommended"]?.ToString() ?? "—")</td>
+                        <td style="color:#94a3b8;">@(r["remarks"]?.ToString() ?? "—")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <div class="empty-state">No reports yet.</div>
+    }
+</div>
